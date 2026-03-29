@@ -1,7 +1,6 @@
 --[[
-                          Neverlose.cc UI Library
     Author: 4lpaca
-	License: MIT
+    Remaker: TungfVN
     Discord: https://arceney.win/discord
     Other-Projects: https://4lpaca.win
 ]]
